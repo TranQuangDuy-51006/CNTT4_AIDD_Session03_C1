@@ -1,0 +1,1 @@
+Nếu Nam giao luôn, agent phải đoán bảng tính cần những dòng nào, phần mới nằm ở đâu, có đưa việc đã xong nhưng chưa giao vào hay không, và chị Linh dùng phần này để làm gì. Nếu đoán sai, đó là lỗi từ nguồn yêu cầu đầu vào chưa đủ rõ, không phải vì agent không đọc được mã.
